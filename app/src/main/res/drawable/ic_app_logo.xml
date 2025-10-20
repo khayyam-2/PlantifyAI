@@ -1,0 +1,81 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Circular background -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M24,2C11.85,2 2,11.85 2,24s9.85,22 22,22 22,-9.85 22,-22S36.15,2 24,2z"/>
+
+    <!-- Main stem -->
+    <path
+        android:fillColor="#558B2F"
+        android:pathData="M24,38 L24,18 C24,18 24,16 24,14"/>
+    <path
+        android:strokeColor="#558B2F"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M24,14 L24,38"/>
+
+    <!-- Left leaf (bottom) -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M24,28 Q16,30 12,26 Q10,24 12,20 Q14,18 18,18 Q22,20 24,22 L24,28 Z"/>
+    <path
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"
+        android:pathData="M24,24 Q20,24 16,23"/>
+
+    <!-- Right leaf (bottom) -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M24,28 Q32,30 36,26 Q38,24 36,20 Q34,18 30,18 Q26,20 24,22 L24,28 Z"/>
+    <path
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"
+        android:pathData="M24,24 Q28,24 32,23"/>
+
+    <!-- Left leaf (middle) -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M24,20 Q18,21 14,18 Q12,16 14,13 Q16,11 20,12 Q23,14 24,16 L24,20 Z"/>
+    <path
+        android:strokeColor="#66BB6A"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"
+        android:pathData="M24,17 Q21,17 17,16"/>
+
+    <!-- Right leaf (middle) -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M24,20 Q30,21 34,18 Q36,16 34,13 Q32,11 28,12 Q25,14 24,16 L24,20 Z"/>
+    <path
+        android:strokeColor="#66BB6A"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"
+        android:pathData="M24,17 Q27,17 31,16"/>
+
+    <!-- Top leaf (center) -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M24,14 Q24,8 20,6 Q18,5 16,7 Q15,9 16,12 Q18,14 21,14 Q22.5,14 24,14 Z"/>
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M24,14 Q24,8 28,6 Q30,5 32,7 Q33,9 32,12 Q30,14 27,14 Q25.5,14 24,14 Z"/>
+
+    <!-- Center vein for top leaves -->
+    <path
+        android:strokeColor="#81C784"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round"
+        android:pathData="M24,14 Q22,12 20,9"/>
+    <path
+        android:strokeColor="#81C784"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round"
+        android:pathData="M24,14 Q26,12 28,9"/>
+</vector>

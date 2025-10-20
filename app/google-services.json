@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "74317141235",
+    "project_id": "plantdiseasedetection-3e807",
+    "storage_bucket": "plantdiseasedetection-3e807.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:74317141235:android:df4e051b7e8fdc54189386",
+        "android_client_info": {
+          "package_name": "com.example.khayyamabbasi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbR7PqiqTd8wTHl9efkmUw6Oj_2tHXYJQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
